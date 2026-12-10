@@ -8,6 +8,22 @@ MCM_ONE is a free fan preservation project. It keeps the soul of the original Mo
 
 It runs from **your own copy** of Motocross Madness. No original game files are included here.
 
+## Install
+
+1. Download **[mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)**.
+2. Put it in your Motocross Madness **`GAME`** folder, right beside the original **`MCM.EXE`**:
+   ```
+   Motocross Madness\GAME\
+       MCM.EXE                 <- the original game
+       mcm-one-launcher.exe    <- put the launcher here
+   ```
+3. Run **mcm-one-launcher.exe** and click **Install**. It downloads `mcm-one.exe` into the same folder.
+4. Click **Play**.
+
+Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
+
+> **"Windows protected your PC"**: the launcher isn't code-signed, so Windows may warn you the first time. Click **More info**, then **Run anyway**.
+
 ## What's new
 
 - **New menus** in 16:9, with controller support. The Classic menus are still there if you want them.
@@ -16,19 +32,6 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 - **Tournament, Season and Custom Season**, including your own tracks.
 - **HUD 2.0** (speedometer, stats, preload meter), **Roost 2.0**, **Exhaust smoke 2.0** and an optional **Physics 2.0**.
 - **Baja with up to 30 AI riders**, podium name signs, and custom bike and rider skins.
-
-## Install
-
-1. Download **`mcm-one-launcher.exe`**, either from this page or from the [latest release](https://github.com/kamshaft/mcm-one/releases/latest).
-2. Put it in your Motocross Madness **`GAME`** folder: the one with `MCM.EXE` in it.
-3. Run it and click **Install**. The launcher downloads `mcm-one.exe` for you.
-4. Click **Play**.
-
-Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
-
-You can also download `mcm-one.exe` on its own and put it in the same `GAME` folder.
-
-> **"Windows protected your PC"**: the exes aren't code-signed, so Windows may warn you the first time. Click **More info**, then **Run anyway**.
 
 ## Settings
 
