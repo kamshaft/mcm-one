@@ -56,7 +56,7 @@ Every time you open the launcher, it checks for a new version. When there is one
 - New stats panel, plus an analogue or digital speedometer, each sized 50-200%.
 - Preload meter that shows the lean-flick "preload pop".
 - Arrow 2.0: a new orange dart-style direction arrow, or the Classic one.
-- Adjustable AI rider name labels.
+- AI rider name labels can be resized (50-300%).
 
 #### Graphics 2.0
 Everything is on by default and can be switched off.
@@ -73,6 +73,9 @@ Everything is on by default and can be switched off.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
+- New AI rider names, shuffled every race from a list of 33:
+  - always racing (when there are enough riders): DOBBO, MXDIRT, SPAWN, KAM, BRUCEATK, AMA KING, RONRON;
+  - the rest are picked at random: RICKY, RICK, JEFF, JEREMY, BOB, DAVID, BROC, DAMON, JEAN-MICHEL, MIKE, ELI, DOUG, KEVIN, JOHNNY, COOPER, DONNIE, RYAN, CHAD, JAMES, DANNY, EZRA, TRAVIS, GUY, KEN, ERIC, GREG.
 
 #### LAN multiplayer
 - Host or join a race on your local network. The old DirectPlay code isn't used.
