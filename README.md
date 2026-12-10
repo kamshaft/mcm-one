@@ -38,6 +38,7 @@ Every time you open the launcher, it checks for a new version. When there is one
 #### New menus
 - <sub>A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.</sub>
 - <sub>Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course and gate count.</sub>
+- <sub>Quick track picking: press a letter on the keyboard to jump to the first track starting with it. Arrows, d-pad and the mouse wheel also work, and the list wraps around.</sub>
 - <sub>Tournament, Season and Custom Season: build your own calendar, including your own tracks.</sub>
 - <sub>New loading screen, pause menu, results screen and Track Records screen.</sub>
 - <sub>Rider & Bike screen with a rotating 3D preview, the garage, and custom bike and rider skins from your own PNG files.</sub>
