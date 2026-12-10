@@ -1,3 +1,5 @@
+<p align="center"><img src="images/logo.png" alt="MCM_ONE" width="300"></p>
+
 # MCM_ONE
 
 **Motocross Madness (1998), ready for today's PCs.**
