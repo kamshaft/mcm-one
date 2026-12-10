@@ -64,7 +64,7 @@ Everything is on by default and can be switched off.
 - Lens flare that hides behind hills, a soft sky, and less shimmering on distant ground.
 - Shadows for AI riders, start/finish gates and Baja gates. Sharper bike and rider shadows that merge cleanly and fade in a hill's shade.
 - Better lighting and smooth shading on the bikes and riders.
-- Roost 2.0: better dust from the tyres, coloured by the ground under each tyre (snow, sand, mud...).
+- Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...).
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
 
