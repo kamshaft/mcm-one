@@ -75,7 +75,7 @@ Everything is on by default and can be switched off.
 - Opponent count can be set for every event.
 - New AI rider names, shuffled every race from a list of 33:
   - always racing (when there are enough riders): DOBBO, MXDIRT, SPAWN, KAM, BRUCEATK, AMA KING, RONRON;
-  - the rest are picked at random: RICKY, RICK, JEFF, JEREMY, BOB, DAVID, BROC, DAMON, JEAN-MICHEL, MIKE, ELI, DOUG, KEVIN, JOHNNY, COOPER, DONNIE, RYAN, CHAD, JAMES, DANNY, EZRA, TRAVIS, GUY, KEN, ERIC, GREG.
+  - the rest are picked at random: RICKY (Carmichael), RICK (Johnson), JEFF (Ward), JEREMY (McGrath), BOB (Hannah), DAVID (Bailey), BROC (Glover), DAMON (Bradshaw), JEAN-MICHEL (Bayle), MIKE (LaRocco), ELI (Tomac), DOUG (Henry), KEVIN (Windham), JOHNNY (O'Mara), COOPER (Webb), DONNIE (Hansen), RYAN (Dungey), CHAD (Reed), JAMES (Stewart), DANNY (LaPorte), EZRA (Lusk), TRAVIS (Pastrana), GUY (Cooper), KEN (Roczen), ERIC (Geboers), GREG (Albertyn).
 
 #### LAN multiplayer
 - Host or join a race on your local network. The old DirectPlay code isn't used.
