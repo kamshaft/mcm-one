@@ -1,0 +1,41 @@
+# MCM_ONE
+
+**Motocross Madness (1998), ready for today's PCs.**
+
+MCM_ONE is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN multiplayer.
+
+It runs from **your own copy** of Motocross Madness. No original game files are included here.
+
+## What's new
+
+- **New menus** in 16:9, with controller support. The Classic menus are still there if you want them.
+- **OpenGL renderer**: widescreen up to 4K at 60+ FPS, anti-aliasing, VSync, and better shadows and lighting.
+- **LAN multiplayer**: host or join a race on your local network.
+- **Tournament, Season and Custom Season**, including your own tracks.
+- **HUD 2.0** (speedometer, stats, preload meter), **Roost 2.0**, **Exhaust smoke 2.0** and an optional **Physics 2.0**.
+- **Baja with up to 30 AI riders**, podium name signs, and custom bike and rider skins.
+
+## Install
+
+1. Download **`mcm-one-launcher.exe`**, either from this page or from the [latest release](https://github.com/kamshaft/mcm-one/releases/latest).
+2. Put it in your Motocross Madness **`GAME`** folder: the one with `MCM.EXE` in it.
+3. Run it and click **Install**. The launcher downloads `mcm-one.exe` for you.
+4. Click **Play**.
+
+Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
+
+You can also download `mcm-one.exe` on its own and put it in the same `GAME` folder.
+
+> **"Windows protected your PC"**: the exes aren't code-signed, so Windows may warn you the first time. Click **More info**, then **Run anyway**.
+
+## Settings
+
+Settings are saved in `MCM_ONE.ini` in the `GAME` folder. Nothing is written to the registry, so the game folder can be copied to another PC as it is.
+
+## Patch notes
+
+See [Releases](https://github.com/kamshaft/mcm-one/releases) for what changed in each version. The launcher shows the same notes.
+
+## Disclaimer
+
+MCM_ONE is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Microsoft or Rainbow Studios. Motocross Madness is a trademark of its respective owners. You need your own copy of the original game.
