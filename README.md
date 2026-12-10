@@ -32,6 +32,16 @@ You can also download `mcm-one.exe` on its own and put it in the same `GAME` fol
 
 Settings are saved in `MCM_ONE.ini` in the `GAME` folder. Nothing is written to the registry, so the game folder can be copied to another PC as it is.
 
+## To-do list
+
+Planned work, in no fixed order:
+
+- **LAN testing**: Supercross, Baja and Stunt events over LAN.
+- **30-player multiplayer Baja**: up to 30 players in multiplayer Baja events. Single-player Baja already has 30 AI riders.
+- **Multiplayer locked to 60 FPS**: every multiplayer race runs at the same fixed rate for all players. Single player keeps the VSync options.
+- **In-game console**: press `~` for a see-through drop-down console to change things live, such as moving the sun or adding an AI rider.
+- **Online multiplayer**: comes once LAN multiplayer is fully finished.
+
 ## Patch notes
 
 See [Releases](https://github.com/kamshaft/mcm-one/releases) for what changed in each version. The launcher shows the same notes.
