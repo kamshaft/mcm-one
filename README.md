@@ -28,14 +28,24 @@ Every time you open the launcher, it checks for a new version. When there is one
 
 ## What's new
 
-### Runs on modern Windows
+- **Modern Windows:** OpenGL, widescreen up to 4K at 60+ FPS, with no wrappers needed.
+- **New menus** with full controller support, plus Tournament, Season and Custom Season.
+- **LAN multiplayer**, with no DirectPlay needed.
+- **HUD 2.0 and Graphics 2.0:** new speedometer, better shadows, dust and exhaust smoke.
+- **Baja with up to 30 AI riders**, podium name signs, and custom bike and rider skins.
+- **Physics 2.0** (optional), ready for future tuning.
+
+<details>
+<summary><b>Full feature list</b></summary>
+
+#### Runs on modern Windows
 - Runs on Windows 10 and 11 with no wrappers or extra DLLs. The old DirectX 5 graphics are replaced with OpenGL.
 - Widescreen at 720p, 1080p, 1440p and 4K, fullscreen or windowed, at 60+ FPS. VSync: On, 60 FPS or Off.
 - 24-bit colour, so no more colour banding on the terrain.
 - Portable: settings live in an ini file, nothing goes in the registry, and the original game files are never changed.
 - A launcher that installs, updates and starts the game.
 
-### New menus
+#### New menus
 - A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.
 - Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course and gate count.
 - Tournament, Season and Custom Season: build your own calendar, including your own tracks.
@@ -44,20 +54,20 @@ Every time you open the launcher, it checks for a new version. When there is one
 - Options tabs for Game, Graphics, Graphics 2.0, HUD, Sound, Controls, Garage and Profile, each with Restore Defaults.
 - Menu sounds and background ambience, using the game's own sounds.
 
-### Controllers
+#### Controllers
 - Xbox and PlayStation pads work everywhere, including all the menus.
 - Analog throttle on the right trigger and smooth analog steering.
 - In-race camera controls on the pad: camera type, rotate with the right stick, click to reset.
 - Rumble on crashes and collisions.
 - PgUp and PgDn cycle the camera through the riders in live race order.
 
-### HUD 2.0
+#### HUD 2.0
 - New stats panel, plus an analogue or digital speedometer, each sized 50-200%.
 - Preload meter that shows the lean-flick "preload pop".
 - Arrow 2.0: a new orange dart-style direction arrow, or the Classic one.
 - Adjustable AI rider name labels.
 
-### Graphics 2.0
+#### Graphics 2.0
 Everything is on by default and can be switched off.
 - Anti-aliasing (MSAA, SSAA, FXAA) and alpha to coverage.
 - Lens flare that hides behind hills, a soft sky, and less shimmering on distant ground.
@@ -67,18 +77,20 @@ Everything is on by default and can be switched off.
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
 
-### Gameplay
+#### Gameplay
 - Physics 2.0: an exact copy of the stock bike physics, ready for future tuning. Off by default.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
 
-### LAN multiplayer
+#### LAN multiplayer
 - Host or join a race on your local network. The old DirectPlay code isn't used.
 - Joining finds the host automatically.
 - Lobby with ready-up for 2-10 riders. The host picks the race.
 - Synced countdown, grid, bumping, names and each player's rider and bike look.
 - Tested on National races so far. Supercross, Baja and Stunt are still to be tested over LAN.
+
+</details>
 
 ## Settings
 
