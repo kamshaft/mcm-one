@@ -86,7 +86,7 @@ Everything is on by default and can be switched off.
 
 ## Settings
 
-Settings are saved in `MCM_ONE.ini` in the `GAME` folder. Nothing is written to the registry, so the game folder can be copied to another PC as it is.
+Settings are saved in `mcm-one.ini` in the `GAME` folder (made automatically if it is missing). Nothing is written to the registry, so the game folder can be copied to another PC as it is.
 
 ## To-do list
 
