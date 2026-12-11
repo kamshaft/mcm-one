@@ -84,12 +84,14 @@ Everything is on by default and can be switched off.
 - Joining finds the host automatically.
 - Lobby with ready-up for 2-10 riders, or up to **30 riders in Baja (beta)**. The host picks the race.
 - Synced countdown, grid, bumping, names and each player's rider and bike look.
+- Missing the host's track? The **track auto-downloader** gets it from the host (see below).
 - Tested on National races so far. Supercross, Baja and Stunt are still to be tested over LAN.
 
 #### Online multiplayer (in testing)
 - **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10, or 30 in Baja, beta) and whether it's OPEN, FULL or IN PROGRESS.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
+- In the race lobby, riders see the host's track picture with the event and laps across the top, the riders list and a big READY button. The host picks the track and settings.
 - Missing the host's track? The **track auto-downloader** gets it from the host (see below).
 - Runs on Epic Online Services. No Epic account or login needed.
 - The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
@@ -112,7 +114,7 @@ Settings are saved in `mcm-one.ini` in the `GAME` folder (made automatically if 
 Planned work, in no fixed order:
 
 - **LAN testing**: Supercross, Baja and Stunt events over LAN.
-- **30-player multiplayer Baja**: up to 30 players in multiplayer Baja events. Single-player Baja already has 30 AI riders.
+- **30-player multiplayer Baja (beta)**: built in 0.6.6. Needs testing with a big grid.
 - **Multiplayer locked to 60 FPS**: every multiplayer race runs at the same fixed rate for all players. Single player keeps the VSync options.
 - **In-game console**: press `~` for a see-through drop-down console to change things live, such as moving the sun or adding an AI rider.
 - **Online multiplayer**: testing with real riders.
