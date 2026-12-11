@@ -96,7 +96,7 @@ Everything is on by default and can be switched off.
 
 #### Track auto-downloader (online and LAN)
 - Don't have the host's track? Join anyway: JOIN works on every open room, and the track downloads straight from the host, right in the lobby. No hunting for files.
-- **Auto** (the default) starts the download by itself. **Manual** shows a **DOWNLOAD TRACK** button with the size. Switch between them under **Missing track download** in the lobby's EVENT panel. The choice is remembered.
+- **Auto** (the default) starts the download by itself. **Manual** shows a **DOWNLOAD TRACK** button with the size. Switch with the **Auto-download missing tracks** checkbox at the top right of the race lobby. The choice is remembered.
 - A progress bar shows in the track picture, and the host sees "downloading 45%" next to your name. READY unlocks as soon as the track is in.
 - Zipped tracks arrive as their .zip, so deleting the .zip removes the track again. Loose tracks arrive as loose files.
 - Takes a few seconds on LAN, and around 10 seconds online for a typical 4-6 MB custom track.
