@@ -90,6 +90,7 @@ Everything is on by default and can be switched off.
 - **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10) and whether it's OPEN, FULL or IN PROGRESS.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
+- **Track sharing** (online and LAN): if you don't have the host's track, it downloads from the host in the lobby. Zipped tracks arrive as their zip. Choose **Auto** or **Manual** download in the lobby's EVENT panel.
 - Runs on Epic Online Services. No Epic account or login needed.
 - The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
 
