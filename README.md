@@ -95,7 +95,7 @@ Everything is on by default and can be switched off.
 - The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
 
 #### Track auto-downloader (online and LAN)
-- Joined a race but don't have the host's track? It downloads straight from the host, right in the lobby. No hunting for files.
+- Don't have the host's track? Join anyway: JOIN works on every open room, and the track downloads straight from the host, right in the lobby. No hunting for files.
 - **Auto** (the default) starts the download by itself. **Manual** shows a **DOWNLOAD TRACK** button with the size. Switch between them under **Missing track download** in the lobby's EVENT panel. The choice is remembered.
 - A progress bar shows in the track picture, and the host sees "downloading 45%" next to your name. READY unlocks as soon as the track is in.
 - Zipped tracks arrive as their .zip, so deleting the .zip removes the track again. Loose tracks arrive as loose files.
