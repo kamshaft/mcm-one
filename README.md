@@ -39,6 +39,7 @@ Every time you open the launcher, it checks for a new version. When there is one
 - A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.
 - Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course and gate count.
 - Quick track picking: press a letter on the keyboard to jump to the first track starting with it. Arrows, d-pad and the mouse wheel also work, and the list wraps around.
+- Tracks in .zip files: drop a downloaded track's .zip into its event folder (for example `TERAFORM\NATIONAL`) and it shows up in the track list. No unzipping needed. Delete the .zip and the track is gone again.
 - Tournament, Season and Custom Season: build your own calendar, including your own tracks.
 - New loading screen, pause menu, results screen and Track Records screen.
 - Rider & Bike screen with a rotating 3D preview, the garage, and custom bike and rider skins from your own PNG files.
@@ -62,6 +63,7 @@ Every time you open the launcher, it checks for a new version. When there is one
 Everything is on by default and can be switched off.
 - Anti-aliasing (MSAA, SSAA, FXAA) and alpha to coverage.
 - Lens flare that hides behind hills, a soft sky, and less shimmering on distant ground.
+- Terrain detail: a fine grain over the ground texture up close, so the old blurry terrain looks sharper when you ride over it. It fades out in the distance, so no repeating pattern.
 - Shadows for AI riders, start/finish gates and Baja gates. Sharper bike and rider shadows that merge cleanly and fade in a hill's shade.
 - Better lighting and smooth shading on the bikes and riders.
 - Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...).
