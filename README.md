@@ -90,9 +90,18 @@ Everything is on by default and can be switched off.
 - **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10) and whether it's OPEN, FULL or IN PROGRESS.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
-- **Track sharing** (online and LAN): if you don't have the host's track, it downloads from the host in the lobby. Zipped tracks arrive as their zip. Choose **Auto** or **Manual** download in the lobby's EVENT panel.
+- Missing the host's track? The **track auto-downloader** gets it from the host (see below).
 - Runs on Epic Online Services. No Epic account or login needed.
 - The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
+
+#### Track auto-downloader (online and LAN)
+- Joined a race but don't have the host's track? It downloads straight from the host, right in the lobby. No hunting for files.
+- **Auto** (the default) starts the download by itself. **Manual** shows a **DOWNLOAD TRACK** button with the size. Switch between them under **Missing track download** in the lobby's EVENT panel. The choice is remembered.
+- A progress bar shows in the track picture, and the host sees "downloading 45%" next to your name. READY unlocks as soon as the track is in.
+- Zipped tracks arrive as their .zip, so deleting the .zip removes the track again. Loose tracks arrive as loose files.
+- Takes a few seconds on LAN, and around 10 seconds online for a typical 4-6 MB custom track.
+- Safe by design: it only sends the host's current track, never overwrites a file you already have, checks every file before installing it, and has a 64 MB limit.
+- Downloaded tracks also work in Single Player, like any installed track.
 
 ## Settings
 
