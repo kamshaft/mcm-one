@@ -19,7 +19,7 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
        MCM.EXE                 <- the original game
        mcm-one-launcher.exe    <- put the launcher here
    ```
-3. Run **mcm-one-launcher.exe** and click **Install**. It downloads `mcm-one.exe` into the same folder.
+3. Run **mcm-one-launcher.exe** and click **Install**. It downloads `mcm-one.exe` and the online files (`mcm-one-eos.exe`, Epic's `EOSSDK-Win64-Shipping.dll`) into the same folder.
 4. Click **Play**.
 
 Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
@@ -91,7 +91,7 @@ Everything is on by default and can be switched off.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
 - Runs on Epic Online Services. No Epic account or login needed.
-- The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) will be installed by the launcher in a coming update.
+- The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
 
 ## Settings
 
@@ -105,7 +105,7 @@ Planned work, in no fixed order:
 - **30-player multiplayer Baja**: up to 30 players in multiplayer Baja events. Single-player Baja already has 30 AI riders.
 - **Multiplayer locked to 60 FPS**: every multiplayer race runs at the same fixed rate for all players. Single player keeps the VSync options.
 - **In-game console**: press `~` for a see-through drop-down console to change things live, such as moving the sun or adding an AI rider.
-- **Online multiplayer**: testing with real riders, and the launcher update that installs the online files.
+- **Online multiplayer**: testing with real riders.
 
 ## Patch notes
 
