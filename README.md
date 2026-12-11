@@ -82,12 +82,12 @@ Everything is on by default and can be switched off.
 #### LAN multiplayer
 - Host or join a race on your local network. The old DirectPlay code isn't used.
 - Joining finds the host automatically.
-- Lobby with ready-up for 2-10 riders. The host picks the race.
+- Lobby with ready-up for 2-10 riders, or up to **30 riders in Baja (beta)**. The host picks the race.
 - Synced countdown, grid, bumping, names and each player's rider and bike look.
 - Tested on National races so far. Supercross, Baja and Stunt are still to be tested over LAN.
 
 #### Online multiplayer (in testing)
-- **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10) and whether it's OPEN, FULL or IN PROGRESS.
+- **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10, or 30 in Baja, beta) and whether it's OPEN, FULL or IN PROGRESS.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
 - Missing the host's track? The **track auto-downloader** gets it from the host (see below).
