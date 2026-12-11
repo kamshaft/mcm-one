@@ -4,7 +4,7 @@
 
 **Motocross Madness (1998), ready for today's PCs.**
 
-MCM_ONE is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN multiplayer.
+MCM_ONE is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN and online multiplayer.
 
 It runs from **your own copy** of Motocross Madness. No original game files are included here.
 
@@ -86,6 +86,13 @@ Everything is on by default and can be switched off.
 - Synced countdown, grid, bumping, names and each player's rider and bike look.
 - Tested on National races so far. Supercross, Baja and Stunt are still to be tested over LAN.
 
+#### Online multiplayer (in testing)
+- **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10) and whether it's OPEN, FULL or IN PROGRESS.
+- Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
+- Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
+- Runs on Epic Online Services. No Epic account or login needed.
+- The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) will be installed by the launcher in a coming update.
+
 ## Settings
 
 Settings are saved in `mcm-one.ini` in the `GAME` folder (made automatically if it is missing). Nothing is written to the registry, so the game folder can be copied to another PC as it is.
@@ -98,7 +105,7 @@ Planned work, in no fixed order:
 - **30-player multiplayer Baja**: up to 30 players in multiplayer Baja events. Single-player Baja already has 30 AI riders.
 - **Multiplayer locked to 60 FPS**: every multiplayer race runs at the same fixed rate for all players. Single player keeps the VSync options.
 - **In-game console**: press `~` for a see-through drop-down console to change things live, such as moving the sun or adding an AI rider.
-- **Online multiplayer**: comes once LAN multiplayer is fully finished.
+- **Online multiplayer**: testing with real riders, and the launcher update that installs the online files.
 
 ## Patch notes
 
