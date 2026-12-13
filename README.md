@@ -10,32 +10,24 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 
 ## Install
 
-> **Installing Motocross Madness for the first time?** Don't install DirectPlay. If the original installer offers DirectX/DirectPlay, or Windows asks to turn on the DirectPlay feature, skip it. MCM_ONE has its own multiplayer and doesn't use DirectPlay.
+1. **Install Motocross Madness** from your original CD, if it isn't installed already. If the installer offers DirectX/DirectPlay, or Windows asks to turn on DirectPlay, skip it. MCM_ONE doesn't need it.
+2. **Download [mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)** and move it into your Motocross Madness folder, the folder where **`MCM.EXE`** is.
+3. **Run mcm-one-launcher.exe and click Install.** Windows may say "Windows protected your PC" because the launcher isn't code-signed: click **More info**, then **Run anyway**.
+4. **Click Play.**
 
-1. Download **[mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)**.
-2. Put it in your Motocross Madness folder (where the game is installed), right beside the original **`MCM.EXE`**:
-   ```
-   Motocross Madness\
-       MCM.EXE                 <- the original game
-       mcm-one-launcher.exe    <- put the launcher here
-   ```
-3. Run **mcm-one-launcher.exe** and click **Install**. It downloads `mcm-one.exe` and the online files (`mcm-one-eos.exe`, Epic's `EOSSDK-Win64-Shipping.dll`) into the same folder.
-4. Click **Play**.
+That's it. You only add the launcher; it downloads everything else. After installing, the folder looks like this:
+```
+Motocross Madness\
+    MCM.EXE                        <- the original game (already there, never changed)
+    mcm-one-launcher.exe           <- the one file you add
+    mcm-one.exe                    <- downloaded by the launcher: MCM_ONE itself
+    mcm-one-eos.exe                <- downloaded by the launcher: online play helper
+    EOSSDK-Win64-Shipping.dll      <- downloaded by the launcher: Epic's online library
+    mcm-one.ini                    <- made on first run: your settings
+    mcm-one-launcher.ini           <- made on first run: launcher settings
+```
 
-> **You only put `mcm-one-launcher.exe` in the folder. The launcher installs everything else.** Once installed, the folder looks like this:
-> ```
-> Motocross Madness\
->     mcm-one-launcher.exe           <- you put this here
->     mcm-one.exe                    <- installed by the launcher: MCM_ONE itself
->     mcm-one-eos.exe                <- installed by the launcher: online play helper
->     EOSSDK-Win64-Shipping.dll      <- installed by the launcher: Epic's online library
->     mcm-one.ini                    <- made on first run: your settings
->     mcm-one-launcher.ini           <- made on first run: launcher settings
-> ```
-
-Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
-
-> **"Windows protected your PC"**: the launcher isn't code-signed, so Windows may warn you the first time. Click **More info**, then **Run anyway**.
+**Updates:** open the launcher. It checks for a new version every time, and when there is one, click **Update**.
 
 ## What's new
 
