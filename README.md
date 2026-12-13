@@ -25,7 +25,6 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 > **You only put `mcm-one-launcher.exe` in the folder. The launcher installs everything else.** Once installed, the folder looks like this:
 > ```
 > Motocross Madness\
->     MCM.EXE                        <- the original game (already there, never changed)
 >     mcm-one-launcher.exe           <- you put this here
 >     mcm-one.exe                    <- installed by the launcher: MCM_ONE itself
 >     mcm-one-eos.exe                <- installed by the launcher: online play helper
