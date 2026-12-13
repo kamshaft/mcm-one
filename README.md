@@ -13,9 +13,9 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 > **Installing Motocross Madness for the first time?** Don't install DirectPlay. If the original installer offers DirectX/DirectPlay, or Windows asks to turn on the DirectPlay feature, skip it. MCM_ONE has its own multiplayer and doesn't use DirectPlay.
 
 1. Download **[mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)**.
-2. Put it in your Motocross Madness **`GAME`** folder, right beside the original **`MCM.EXE`**:
+2. Put it in your Motocross Madness folder (where the game is installed), right beside the original **`MCM.EXE`**:
    ```
-   Motocross Madness\GAME\
+   Motocross Madness\
        MCM.EXE                 <- the original game
        mcm-one-launcher.exe    <- put the launcher here
    ```
@@ -107,7 +107,7 @@ Everything is on by default and can be switched off.
 
 ## Settings
 
-Settings are saved in `mcm-one.ini` in the `GAME` folder (made automatically if it is missing). Nothing is written to the registry, so the game folder can be copied to another PC as it is.
+Settings are saved in `mcm-one.ini` in the game folder, beside `MCM.EXE` (made automatically if it is missing). Nothing is written to the registry, so the game folder can be copied to another PC as it is.
 
 ## To-do list
 
