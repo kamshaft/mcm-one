@@ -22,6 +22,18 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 3. Run **mcm-one-launcher.exe** and click **Install**. It downloads `mcm-one.exe` and the online files (`mcm-one-eos.exe`, Epic's `EOSSDK-Win64-Shipping.dll`) into the same folder.
 4. Click **Play**.
 
+Once installed, your Motocross Madness folder has these MCM_ONE files beside the original game:
+```
+Motocross Madness\
+    MCM.EXE                        <- the original game (never changed)
+    mcm-one-launcher.exe           <- the launcher: install, update, play
+    mcm-one.exe                    <- MCM_ONE itself
+    mcm-one-eos.exe                <- online play helper (Epic Online Services)
+    EOSSDK-Win64-Shipping.dll      <- Epic's online library, used by the helper
+    mcm-one.ini                    <- your settings (made on first run)
+    mcm-one-launcher.ini           <- launcher settings (made on first run)
+```
+
 Every time you open the launcher, it checks for a new version. When there is one, click **Update**.
 
 > **"Windows protected your PC"**: the launcher isn't code-signed, so Windows may warn you the first time. Click **More info**, then **Run anyway**.
