@@ -1,16 +1,16 @@
-<p align="center"><img src="images/logo.png" alt="MCM_ONE" width="300"></p>
+<p align="center"><img src="images/logo.png" alt="MCM ONE" width="300"></p>
 
 <h1 align="center">MCM ONE</h1>
 
 **Motocross Madness (1998), ready for today's PCs.**
 
-MCM_ONE is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN and online multiplayer.
+MCM ONE is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN and online multiplayer.
 
 It runs from **your own copy** of Motocross Madness. No original game files are included here.
 
 ## Install
 
-1. **Install Motocross Madness** from your original CD, if it isn't installed already. If the installer offers DirectX/DirectPlay, or Windows asks to turn on DirectPlay, skip it. MCM_ONE doesn't need it.
+1. **Install Motocross Madness** from your original CD, if it isn't installed already. If the installer offers DirectX/DirectPlay, or Windows asks to turn on DirectPlay, skip it. MCM ONE doesn't need it.
 2. **Download [mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)** and move it into your Motocross Madness folder, the folder where **`MCM.EXE`** is.
 3. **Run mcm-one-launcher.exe and click Install.** Windows may say "Windows protected your PC" because the launcher isn't code-signed: click **More info**, then **Run anyway**.
 4. **Click Play.**
@@ -20,7 +20,7 @@ That's it. You only add the launcher; it downloads everything else. After instal
 Motocross Madness\
     MCM.EXE                        <- the original game (already there, never changed)
     mcm-one-launcher.exe           <- the one file you add
-    mcm-one.exe                    <- downloaded by the launcher: MCM_ONE itself
+    mcm-one.exe                    <- downloaded by the launcher: MCM ONE itself
     mcm-one-eos.exe                <- downloaded by the launcher: online play helper
     EOSSDK-Win64-Shipping.dll      <- downloaded by the launcher: Epic's online library
     mcm-one.ini                    <- made on first run: your settings
@@ -132,4 +132,4 @@ See [Releases](https://github.com/kamshaft/mcm-one/releases) for what changed in
 
 ## Disclaimer
 
-MCM_ONE is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Microsoft or Rainbow Studios. Motocross Madness is a trademark of its respective owners. You need your own copy of the original game.
+MCM ONE is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Microsoft or Rainbow Studios. Motocross Madness is a trademark of its respective owners. You need your own copy of the original game.
