@@ -40,6 +40,7 @@ Motocross Madness\
 
 #### New menus
 - A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.
+- A title screen with PRESS START and blowing dust. Press a controller button to use the menus with your pad, or any key or a click for keyboard and mouse.
 - Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course and gate count.
 - Quick track picking: press a letter on the keyboard to jump to the first track starting with it. Arrows, d-pad and the mouse wheel also work, and the list wraps around.
 - Tracks in .zip files: drop a downloaded track's .zip into its event folder (for example `TERAFORM\NATIONAL`) and it shows up in the track list. No unzipping needed. Delete the .zip and the track is gone again.
@@ -47,6 +48,7 @@ Motocross Madness\
 - New loading screen, pause menu, results screen and Track Records screen.
 - Rider & Bike screen with a rotating 3D preview, the garage, and custom bike and rider skins from your own PNG files.
 - Options tabs for Game, Graphics, Graphics 2.0, HUD, Sound, Controls, Garage and Profile, each with Restore Defaults.
+- Sound options: choose the output device (speakers or headset), an Overall volume that plays a sample sound as you change it, and a separate Menu sound volume.
 - Menu sounds and background ambience, using the game's own sounds.
 
 #### Controllers
@@ -61,6 +63,7 @@ Motocross Madness\
 - Preload meter that shows the lean-flick "preload pop".
 - Arrow 2.0: a new orange dart-style direction arrow, or the Classic one.
 - AI rider name labels can be resized (50-300%).
+- Baja: Behind leader shows your gap to the leader at each gate.
 
 #### Graphics 2.0
 Everything is on by default and can be switched off.
@@ -103,6 +106,7 @@ Everything is on by default and can be switched off.
 - Don't have the host's track? Join anyway: JOIN works on every open room, and the track downloads straight from the host, right in the lobby. No hunting for files.
 - **Auto** (the default) starts the download by itself. **Manual** shows a **DOWNLOAD TRACK** button with the size. Switch with the **Auto-download missing tracks** checkbox at the top right of the race lobby. The choice is remembered.
 - A progress bar shows in the track picture, and the host sees "downloading 45%" next to your name. READY unlocks as soon as the track is in.
+- The host sees a SENDING badge on the track picture while riders download. A track with missing files is never sent, and the host is shown what's missing.
 - Zipped tracks arrive as their .zip, so deleting the .zip removes the track again. Loose tracks arrive as loose files.
 - Takes a few seconds on LAN, and around 10 seconds online for a typical 4-6 MB custom track.
 - Safe by design: it only sends the host's current track, never overwrites a file you already have, checks every file before installing it, and has a 64 MB limit.
