@@ -63,7 +63,8 @@ Motocross Madness\
 - Preload meter that shows the lean-flick "preload pop".
 - Arrow 2.0: a new orange dart-style direction arrow, or the Classic one.
 - AI rider name labels can be resized (50-300%).
-- Baja: Behind leader shows your gap to the leader at each gate.
+- Behind leader: your gap to the leader, live all around the track in National and Supercross, and at each gate in Baja.
+- Shows which physics is in use under the stats panel.
 
 #### Graphics 2.0
 Everything is on by default and can be switched off.
@@ -75,9 +76,18 @@ Everything is on by default and can be switched off.
 - Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...).
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
+- Smooth animation: the rider's stunts and crashes blend from pose to pose instead of snapping (the original animations ran at only 15-20 frames per second).
+- Draw distance (beta): push the terrain, objects and fog further out, in six steps from the original.
+- No more flickering wheel hubs.
+
+#### Finish fireworks
+- As the leader rides the final stretch, two ground fireworks on both sides of the finish gate go off: colourful spark fountains and rockets bursting above the gate, twice as tall as the gate.
+- They really light up the track, the gate and the riders around them, and keep going until the last rider finishes and on through the podium.
+- Two small yellow streamers on both sides of the podium.
+- In National, Supercross and Baja races, each with its own on/off checkbox in Options > Game (all on by default).
 
 #### Gameplay
-- Physics 2.0: an exact copy of the stock bike physics, ready for future tuning. Off by default.
+- Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; B and C are exact copies of the original physics, ready for tuning. The panel in Rider & Bike describes what each profile changes.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
