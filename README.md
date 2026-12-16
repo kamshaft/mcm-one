@@ -36,7 +36,6 @@ Motocross Madness\
 - Widescreen at 720p, 1080p, 1440p and 4K, fullscreen or windowed, at 60+ FPS. VSync: On, 60 FPS or Off.
 - 24-bit colour, so no more colour banding on the terrain.
 - Portable: settings live in an ini file, nothing goes in the registry, and the original game files are never changed.
-- A launcher that installs, updates and starts the game.
 
 #### New menus
 - A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.
@@ -100,17 +99,14 @@ Everything is on by default and can be switched off.
 - Joining finds the host automatically.
 - Lobby with ready-up for 2-10 riders, or up to **30 riders in Baja (beta)**. The host picks the race.
 - Synced countdown, grid, bumping, names and each player's rider and bike look.
-- Missing the host's track? The **track auto-downloader** gets it from the host (see below).
 - Tested on National races so far. Supercross, Baja and Stunt are still to be tested over LAN.
 
 #### Online multiplayer (in testing)
-- **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders (up to 10, or 30 in Baja, beta) and whether it's OPEN, FULL or IN PROGRESS.
+- **Multiplayer > RACE ONLINE** lists every online race as a card: the track being raced, the number of riders and whether it's OPEN, FULL or IN PROGRESS.
 - Join a race from its card, or press **HOST A RACE** to open your own room, named after you ("Kam's Race"). No passwords: anyone can join.
 - Full rooms and races in progress are shown but can't be joined. After each race the room opens again, so new riders can join between races.
 - In the race lobby, riders see the host's track picture with the event and laps across the top, the riders list and a big READY button. The host picks the track and settings.
-- Missing the host's track? The **track auto-downloader** gets it from the host (see below).
 - Runs on Epic Online Services. No Epic account or login needed.
-- The online files (`mcm-one-eos.exe` and Epic's `EOSSDK-Win64-Shipping.dll`) are installed and updated by the launcher (0.1.4 or newer; older launchers update themselves).
 
 #### Track auto-downloader (online and LAN)
 - Don't have the host's track? Join anyway: JOIN works on every open room, and the track downloads straight from the host, right in the lobby. No hunting for files.
