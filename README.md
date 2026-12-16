@@ -45,8 +45,8 @@ Motocross Madness\
 - Tracks in .zip files: drop a downloaded track's .zip into its event folder (for example `TERAFORM\NATIONAL`) and it shows up in the track list. No unzipping needed. Delete the .zip and the track is gone again.
 - Tournament, Season and Custom Season: build your own calendar, including your own tracks.
 - New loading screen, pause menu, results screen and Track Records screen.
-- Rider & Bike screen with a rotating 3D preview, the garage, and custom bike and rider skins from your own PNG files.
-- Options tabs for Game, Graphics, Graphics 2.0, HUD, Sound, Controls, Garage and Profile, each with Restore Defaults.
+- Rider & Bike screen with a rotating 3D preview, custom bike and rider skins from your own PNG files, and tabs for the Garage, Physics 2.0 and Profiles.
+- Options tabs for Game, Graphics, Graphics 2.0, HUD, Sound and Controls, each with Restore Defaults.
 - Sound options: choose the output device (speakers or headset), an Overall volume that plays a sample sound as you change it, and a separate Menu sound volume.
 - Menu sounds and background ambience, using the game's own sounds.
 
