@@ -76,7 +76,6 @@ Everything is on by default and can be switched off.
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
 - Smooth animation: the rider's stunts and crashes blend from pose to pose instead of snapping (the original animations ran at only 15-20 frames per second).
-- Draw distance (beta): push the terrain, objects and fog further out, in six steps from the original.
 - No more flickering wheel hubs.
 
 #### Finish fireworks
