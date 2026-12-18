@@ -89,7 +89,7 @@ Everything is on by default and can be switched off.
 - In National, Supercross and Baja races, each with its own on/off checkbox in Options > Game (all on by default).
 
 #### Gameplay
-- Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; B and C are exact copies of the original physics, ready for tuning. The panel in Rider & Bike describes what each profile changes.
+- Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; Profile B has stronger brakes, less bounce, less lean and stricter crashes; Profile C starts as an exact copy of the original physics and can be tuned in mcm-one.ini. The panel in Rider & Bike describes what each profile changes.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
 - Baja gate smoke: red smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away (on/off in Options > Game).
 - Podium name signs, and the podium can no longer be skipped by accident.
