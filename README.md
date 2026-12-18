@@ -12,8 +12,10 @@ It runs from **your own copy** of Motocross Madness. No original game files are 
 
 1. **Install Motocross Madness** from your original CD, if it isn't installed already. If the installer offers DirectX/DirectPlay, or Windows asks to turn on DirectPlay, skip it. **MCM ONE** doesn't need it.
 2. **Download [mcm-one-launcher.exe](https://github.com/kamshaft/mcm-one/raw/main/mcm-one-launcher.exe)** and move it into your Motocross Madness folder, the folder where **`MCM.EXE`** is.
-3. **Run mcm-one-launcher.exe and click Install.** Windows may say "Windows protected your PC" because the launcher isn't code-signed: click **More info**, then **Run anyway**.
-4. **Click Play.**
+3. **Run mcm-one-launcher.exe.** Windows may say "Windows protected your PC" because the launcher isn't code-signed: click **More info**, then **Run anyway**.
+4. **If the launcher says SETUP NEEDED**, it can't find the game: click **Setup** and pick your Motocross Madness GAME folder (the one with **`MCM.EXE`** in it). The launcher remembers it.
+5. **Click Install.**
+6. **Click Play.**
 
 That's it. You only add the launcher; it downloads everything else. After installing, the folder looks like this:
 ```
@@ -64,6 +66,8 @@ Motocross Madness\
 - AI rider name labels can be resized (50-300%).
 - Behind leader: your gap to the leader, live all around the track in National and Supercross, and at each gate in Baja.
 - Shows which physics is in use under the stats panel.
+- Track mini map (National and Supercross): the track, every rider with their place, and an arrow on the start / finish line.
+- Race messages (camera, On / Off switches, Final Lap...) in white at the bottom centre instead of small green text.
 
 #### Graphics 2.0
 Everything is on by default and can be switched off.
