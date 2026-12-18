@@ -87,6 +87,7 @@ Everything is on by default and can be switched off.
 #### Gameplay
 - Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; B and C are exact copies of the original physics, ready for tuning. The panel in Rider & Bike describes what each profile changes.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
+- Baja gate smoke: red smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away (on/off in Options > Game).
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
 - New AI rider names, shuffled every race from a list of 33:
