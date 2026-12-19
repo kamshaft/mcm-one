@@ -8,7 +8,7 @@
       "id": "game",
       "role": "game",
       "label": "Your Motocross Madness (1998, PC) folder: the CD, a copy of the CD, or the folder the game is installed in.",
-      "help": "It has a GAME folder with MCM.EXE and a LANG folder. The game files are copied next to MCM_ONE once (about 750 MB).",
+      "help": "It has a GAME folder with MCM.EXE and a LANG folder. The game files are copied next to MCM ONE once (about 750 MB).",
       "formats": [{ "type": "folder" }]
     }
   ],
