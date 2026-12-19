@@ -33,7 +33,7 @@ Motocross Madness\
 
 **Using [RecompLauncher](https://recomplauncher.com)?** Each release also has `MCM_ONE-vX.Y.Z-Windows-x64.zip` for it. Point RecompLauncher's Easy Setup at your Motocross Madness folder (the CD, a copy of the CD, or the installed game). It copies the game files (about 750 MB) next to MCM ONE once, then Play starts the game. RecompLauncher keeps MCM ONE up to date, so you don't need mcm-one-launcher.exe there. Windows only.
 
-**Updates:** open the launcher. It checks for a new version every time, and when there is one, click **Update**.
+**Updates:** open the launcher. It checks for a new version every time, and when there is one, click **Update**. If the launcher itself has a new version, it says **NEW LAUNCHER x AVAILABLE** at the top: click it and download the new `mcm-one-launcher.exe` from Releases (replace the old one).
 
 ## What's new
 
