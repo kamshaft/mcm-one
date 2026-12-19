@@ -95,7 +95,7 @@ Everything is on by default and can be switched off.
 #### Gameplay
 - Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; Profile B has stronger brakes, less bounce, less lean and stricter crashes; Profile C starts as an exact copy of the original physics and can be tuned in mcm-one.ini. The panel in Rider & Bike describes what each profile changes.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
-- Baja gate smoke: red smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away, and blue smoke on the start/finish gate when it starts another lap (on/off in Options > Game).
+- Baja gate smoke: blue smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away, and red smoke on the start/finish gate when it starts another lap (on/off in Options > Game).
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
 - New AI rider names, shuffled every race from a list of 33:
