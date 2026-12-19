@@ -46,7 +46,7 @@ Motocross Madness\
 #### New menus
 - A modern 16:9 menu system in the original Motocross Madness colours. The Classic menus are still there if you want them.
 - A title screen with PRESS START and blowing dust. Press a controller button to use the menus with your pad, or any key or a click for keyboard and mouse.
-- Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course and gate count.
+- Every track listed A-Z with its own preview picture, plus laps, opponents, quarry time, Supercross track set and stadium, and Baja course, gate count and laps.
 - Quick track picking: press a letter on the keyboard to jump to the first track starting with it. Arrows, d-pad and the mouse wheel also work, and the list wraps around.
 - Tracks in .zip files: drop a downloaded track's .zip into its event folder (for example `TERAFORM\NATIONAL`) and it shows up in the track list. No unzipping needed. Delete the .zip and the track is gone again.
 - Tournament, Season and Custom Season: build your own calendar, including your own tracks.
@@ -80,7 +80,7 @@ Everything is on by default and can be switched off.
 - Terrain detail: a fine grain over the ground texture up close, so the old blurry terrain looks sharper when you ride over it. It fades out in the distance, so no repeating pattern.
 - Shadows for AI riders, start/finish gates and Baja gates. Sharper bike and rider shadows that merge cleanly and fade in a hill's shade.
 - Better lighting and smooth shading on the bikes and riders.
-- Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...).
+- Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...). Crash dust takes the ground colour too.
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
 - Smooth animation: the rider's stunts and crashes blend from pose to pose instead of snapping (the original animations ran at only 15-20 frames per second).
@@ -95,7 +95,7 @@ Everything is on by default and can be switched off.
 #### Gameplay
 - Physics 2.0 (off by default): three profiles, A, B and C. Profile A is tuned for calmer landings, quicker lean, stronger brakes and steadier steering over bumps; Profile B has stronger brakes, less bounce, less lean and stricter crashes; Profile C starts as an exact copy of the original physics and can be tuned in mcm-one.ini. The panel in Rider & Bike describes what each profile changes.
 - Baja with up to 30 AI riders, a finish gate on the last lap, and a fix for tied podium places.
-- Baja gate smoke: red smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away (on/off in Options > Game).
+- Baja gate smoke: red smoke on both sides of your next waypoint gates, so you can see where they are and which way they face from far away, and blue smoke on the start/finish gate when it starts another lap (on/off in Options > Game).
 - Podium name signs, and the podium can no longer be skipped by accident.
 - Opponent count can be set for every event.
 - New AI rider names, shuffled every race from a list of 33:
