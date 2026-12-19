@@ -1,7 +1,7 @@
 {
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
-  "name": "MCM_ONE",
+  "name": "MCM ONE",
   "repo": "kamshaft/mcm-one",
   "inputs": [
     {
