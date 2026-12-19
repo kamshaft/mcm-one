@@ -1,0 +1,106 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "MCM_ONE",
+  "repo": "kamshaft/mcm-one",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Your Motocross Madness (1998, PC) folder: the CD, a copy of the CD, or the folder the game is installed in.",
+      "help": "It has a GAME folder with MCM.EXE and a LANG folder. The game files are copied next to MCM_ONE once (about 750 MB).",
+      "formats": [{ "type": "folder" }]
+    }
+  ],
+  "start": {
+    "program": ["mcm-one.exe"]
+  },
+  "prepare": {
+    "program": ["mcm-one-setup.cmd"],
+    "args": ["--game={input:game}"],
+    "label": "The game files from your copy",
+    "done": ["{install}/mcm-one-setup.done", "{install}/MCM.EXE"],
+    "keeps_copy": true
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [{ "path": "{install}/mcm-one.ini" }]
+    }
+  ],
+  "settings": [
+    {
+      "id": "fullscreen", "label": "Display", "group": "Video",
+      "help": "Full screen, or a window on the desktop.",
+      "choices": [
+        { "label": "Window", "set": { "MCM_ONE/FullScreen": "0" } },
+        { "label": "Full screen", "set": { "MCM_ONE/FullScreen": "1" } }
+      ],
+      "defaults": { "MCM_ONE/FullScreen": "0" }
+    },
+    {
+      "id": "vsync", "label": "VSync", "group": "Video",
+      "help": "Match the monitor's refresh rate, cap at 60 FPS, or no limit (may tear).",
+      "choices": [
+        { "label": "On", "set": { "MCM_ONE/FrameLimit": "0" } },
+        { "label": "60 FPS", "set": { "MCM_ONE/FrameLimit": "1" } },
+        { "label": "Off", "set": { "MCM_ONE/FrameLimit": "2" } }
+      ],
+      "defaults": { "MCM_ONE/FrameLimit": "0" }
+    },
+    {
+      "id": "physics", "label": "Physics", "group": "Gameplay",
+      "help": "The original 1998 bike physics, or Physics 2.0.",
+      "choices": [
+        { "label": "Original", "set": { "MCM_ONE/Physics2": "0" } },
+        { "label": "Physics 2.0", "set": { "MCM_ONE/Physics2": "1" } }
+      ],
+      "defaults": { "MCM_ONE/Physics2": "0" }
+    },
+    {
+      "id": "physics_profile", "label": "Physics 2.0 profile", "group": "Gameplay",
+      "help": "A: calmer landings, quicker lean. B: stronger brakes, less bounce, stricter crashes. C: your own values from mcm-one.ini.",
+      "when": { "MCM_ONE/Physics2": "1" },
+      "choices": [
+        { "label": "Profile A", "set": { "MCM_ONE/Physics2Profile": "1" } },
+        { "label": "Profile B", "set": { "MCM_ONE/Physics2Profile": "2" } },
+        { "label": "Profile C", "set": { "MCM_ONE/Physics2Profile": "0" } }
+      ],
+      "defaults": { "MCM_ONE/Physics2Profile": "0" }
+    },
+    {
+      "id": "minimap", "label": "Track mini map", "group": "HUD",
+      "help": "The track and every rider, top right, in National and Supercross races.",
+      "choices": [
+        { "label": "On", "set": { "MCM_ONE/TrackMiniMap": "1" } },
+        { "label": "Off", "set": { "MCM_ONE/TrackMiniMap": "0" } }
+      ],
+      "defaults": { "MCM_ONE/TrackMiniMap": "1" }
+    }
+  ],
+  "saves": [
+    "{install}/UI/PROFILE",
+    "{install}/UI/UILST.INI",
+    "{install}/mcm-one.ini",
+    "{install}/TERAFORM/NATIONAL/*.his",
+    "{install}/TERAFORM/SEASON/*.his",
+    "{install}/TERAFORM/CANYON/*.his",
+    "{install}/TERAFORM/WAYPOINT/*.his",
+    "{install}/TERAFORM/QUARRIES/*.his",
+    "{install}/TRAKEDIT/TRACKS/*.his",
+    "{install}/SKINS/BIKE",
+    "{install}/SKINS/RIDER"
+  ],
+  "folders": {
+    "game": [{ "path": "{install}" }],
+    "logs": [{ "path": "{install}" }],
+    "skins": [{ "path": "{install}/SKINS" }]
+  },
+  "actions": [
+    { "id": "skins", "label": "Open Skins Folder", "help": "Your own bike and rider skins (PNG files) go in SKINS\\BIKE and SKINS\\RIDER.", "open": "skins" }
+  ],
+  "system": {
+    "windows": { "version": "10" }
+  }
+}

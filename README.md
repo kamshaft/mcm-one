@@ -2,6 +2,8 @@
 
 <h1 align="center">MCM ONE</h1>
 
+<p align="center"><a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a></p>
+
 **Motocross Madness (1998), ready for today's PCs.**
 
 **MCM ONE** is a free fan preservation project. It keeps the soul of the original Motocross Madness and makes it run on Windows 10 and 11 with new menus, modern graphics, and LAN and online multiplayer.
@@ -28,6 +30,8 @@ Motocross Madness\
     mcm-one.ini                    <- made on first run: your settings
     mcm-one-launcher.ini           <- made on first run: launcher settings
 ```
+
+**Using [RecompLauncher](https://recomplauncher.com)?** Each release also has `MCM_ONE-vX.Y.Z-Windows-x64.zip` for it. Point RecompLauncher's Easy Setup at your Motocross Madness folder (the CD, a copy of the CD, or the installed game). It copies the game files (about 750 MB) next to MCM ONE once, then Play starts the game. RecompLauncher keeps MCM ONE up to date, so you don't need mcm-one-launcher.exe there. Windows only.
 
 **Updates:** open the launcher. It checks for a new version every time, and when there is one, click **Update**.
 
