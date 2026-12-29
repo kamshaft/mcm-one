@@ -53,7 +53,7 @@ Motocross Madness\
 - New loading screen, pause menu, results screen and Track Records screen.
 - Rider & Bike screen with a rotating 3D preview, custom bike and rider skins from your own PNG files, and tabs for the Garage, Physics 2.0 and Profiles.
 - Options tabs for Game, Graphics, Graphics 2.0, HUD, Sound and Controls, each with Restore Defaults.
-- Sound options: choose the output device (speakers or headset), an Overall volume that plays a sample sound as you change it, and a separate Menu sound volume.
+- Sound options: choose the output device (speakers or headset; the game offers a quick restart to switch to it), an Overall volume that plays a sample sound as you change it, and a separate Menu sound volume.
 - Menu sounds and background ambience, using the game's own sounds.
 
 #### Controllers
@@ -80,7 +80,7 @@ Everything is on by default and can be switched off.
 - Terrain detail: a fine grain over the ground texture up close, so the old blurry terrain looks sharper when you ride over it. It fades out in the distance, so no repeating pattern.
 - Shadows for AI riders, start/finish gates and Baja gates. Sharper bike and rider shadows that merge cleanly and fade in a hill's shade.
 - Better lighting and smooth shading on the bikes and riders.
-- Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...). Crash dust takes the ground colour too.
+- Roost 2.0: better dust from the tires, coloured by the ground under each tire (snow, sand, mud...). Crash dust takes the ground colour too. Dust also darkens in the shadows of gates and other riders.
 - Exhaust smoke 2.0: denser smoke while riding, plus idle smoke and puffs from the countdown.
 - Remastered podium and start/finish gate textures.
 - Smooth animation: the rider's stunts and crashes blend from pose to pose instead of snapping (the original animations ran at only 15-20 frames per second).
